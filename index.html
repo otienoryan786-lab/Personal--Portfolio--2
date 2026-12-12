@@ -4,20 +4,42 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#10231d">
-  <meta name="description" content="Ryan Otieno is a Software Development student at Moringa School learning to build thoughtful web experiences. Explore his projects and get in touch.">
-  <title>Ryan Otieno | Portfolio</title>
+  <meta name="description" content="Ryan Otieno is a full-stack software development student at Moringa School and a certified graphic designer. See his projects, experience and CV, and get in touch.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ryan Otieno | Software Developer in Training &amp; Graphic Designer">
+  <meta property="og:description" content="Web apps and brand design for Kenyan small businesses and community groups. Projects, experience and CV.">
+  <title>Ryan Otieno | Software Developer in Training &amp; Graphic Designer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Poppins:wght@500;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ryan Otieno",
+    "jobTitle": "Software Developer in Training and Graphic Designer",
+    "alumniOf": ["Moringa School", "NAIROBITS"],
+    "sameAs": [
+      "https://github.com/otienoryan786-lab",
+      "https://www.linkedin.com/in/ryan-o-710b82302/"
+    ]
+  }
+  </script>
 </head>
 <body>
 
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <nav class="nav">
+  <nav class="nav" aria-label="Main">
       <a href="#home" class="nav__logo">Ryan Otieno</a>
       <div class="nav__right">
         <ul class="nav__list">
           <li><a href="#about">About</a></li>
           <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
         <a href="https://github.com/otienoryan786-lab" class="nav__github" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
@@ -27,135 +49,263 @@
   <header class="site-header">
     <div class="hero" id="home">
       <div class="hero__content">
-        <p class="hero__eyebrow"><span class="hero__dot" aria-hidden="true"></span> Software Development Student <span class="hero__eyebrow-divider">/</span> Moringa School</p>
+        <p class="hero__eyebrow"><span class="hero__dot" aria-hidden="true"></span> Software developer in training <span class="hero__eyebrow-divider">/</span> Graphic designer</p>
         <h1 class="hero__title">Learning to build <span>useful things</span> for people and communities.</h1>
-        <p class="hero__subtitle">I’m Ryan, a software development student exploring the web one project at a time. I enjoy turning what I learn into clear, practical experiences.</p>
+        <p class="hero__subtitle">I’m Ryan, a full-stack software development student at Moringa School and a certified graphic designer. I turn real problems of Kenyan small businesses and community groups into working, clearly designed web apps.</p>
         <div class="hero__actions">
-          <a href="#projects" class="button">Explore my projects <span aria-hidden="true">↓</span></a>
-          <a href="mailto:otienoryan786@gmail.com" class="hero__text-link">Get in touch <span aria-hidden="true">↗</span></a>
+          <a href="#projects" class="button">See my projects <span aria-hidden="true">↓</span></a>
+          <a href="assets/Ryan_Otieno_CV.pdf" class="hero__text-link" download>Download my CV <span aria-hidden="true">↓</span></a>
         </div>
       </div>
       <div class="hero__visual">
         <div class="hero__image-frame">
-          <img class="hero__image" src="assets/profile-photo.jpg" alt="Ryan Otieno in a suit and teal tie">
+          <img class="hero__image" src="assets/profile-photo.jpg" width="1482" height="1749" alt="Ryan Otieno in a suit and teal tie">
         </div>
         <div class="hero__note">
-          <span class="hero__note-label">Currently</span>
-          <span>Learning, building &amp; growing</span>
+          <span class="hero__note-label">Open to</span>
+          <span>Internship or junior roles</span>
         </div>
         <span class="hero__visual-mark" aria-hidden="true">RO<span>.</span></span>
       </div>
     </div>
-    <div class="hero__bottom" aria-hidden="true"><span>Curious by nature</span><span class="hero__bottom-line"></span><span>Grounded in learning</span></div>
+    <p class="hero__bottom">
+      <span>Full-stack track, Moringa School</span>
+      <span class="hero__bottom-line" aria-hidden="true"></span>
+      <span>Certificate in Graphic Design, NAIROBITS</span>
+    </p>
   </header>
 
   <main id="main">
 
-    <section class="section" id="about">
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section" id="about" aria-labelledby="about-title">
       <div class="section__heading">
         <p class="section__eyebrow">A little about me</p>
-        <h2 class="section__title">Building a foundation, one project at a time.</h2>
+        <h2 class="section__title" id="about-title">Most people choose between building and designing. I do both.</h2>
       </div>
       <div class="about">
         <div class="about__text">
-          <p>I’m studying Software Development at Moringa School, where I’m learning to turn ideas into websites and applications. My projects are part of that journey: a chance to practice, solve problems and make something useful.</p>
-          <p>I’ve worked with HTML, CSS and JavaScript, and I’m continuing to grow my skills as I work toward becoming a full-stack developer.</p>
+          <p>I’m studying Software Development at Moringa School, where I’m learning to turn ideas into websites and applications, and I trained in graphic design at NAIROBITS. Because I do both, the things I make work properly and look like someone cared about them.</p>
+          <p>My projects start with real problems I’ve seen in Kenyan small businesses and community groups: chama records kept in notebooks, shop owners guessing what to restock. I define the problem, design a solution, build it, test it and document it.</p>
+          <p>I’m looking for an internship or junior role in front-end or full-stack development, or in brand and graphic design.</p>
         </div>
 
         <div class="about__skills">
-          <h3>What I’m learning</h3>
-          <p class="about__skills-intro">Tools and skills I’ve been developing through my studies and projects.</p>
+          <h3>Toolkit</h3>
+          <p class="about__skills-intro">What I use to build and design.</p>
+
+          <h4 class="skills__group">Development</h4>
           <ul class="skills">
             <li>HTML</li>
             <li>CSS</li>
             <li>JavaScript</li>
+            <li>React</li>
+            <li>Python</li>
             <li>Git &amp; GitHub</li>
-            <li>Problem solving</li>
+            <li>Jest &amp; Vitest</li>
           </ul>
+
+          <h4 class="skills__group">Design</h4>
+          <ul class="skills">
+            <li>Branding</li>
+            <li>Logo design</li>
+            <li>Typography</li>
+            <li>Photoshop</li>
+            <li>Illustrator</li>
+            <li>InDesign</li>
+            <li>Canva</li>
+          </ul>
+
           <p class="skills__next"><span aria-hidden="true">↗</span> Growing toward full-stack development</p>
         </div>
       </div>
     </section>
 
-    <section class="section section--alt" id="projects">
+    <!-- ===================== PROJECTS ===================== -->
+    <section class="section section--alt" id="projects" aria-labelledby="projects-title">
       <div class="section__heading section__heading--projects">
         <div>
           <p class="section__eyebrow">Selected work</p>
-          <h2 class="section__title">Projects &amp; practice.</h2>
+          <h2 class="section__title" id="projects-title">Projects &amp; practice.</h2>
         </div>
-        <p class="section__intro">A mix of hands-on learning and ideas brought to life. Each project is a step forward in my development journey.</p>
+        <p class="section__intro">Each project starts with a real problem. Here is what I faced, what I did and what came out of it.</p>
       </div>
+
       <div class="projects">
 
-        <article class="card card--featured">
-          <div class="card__topline"><span class="card__number">01</span><span class="card__category">Group project</span></div>
-          <h3 class="card__title">Leaf and Living</h3>
-          <p class="card__text">
-            My first group project: a collaborative JavaScript web application built with a team to create a thoughtful, practical living experience.
-          </p>
-          <div class="card__actions">
-            <a href="https://github.com/otienoryan786-lab/leaf-and-living" class="card__link card__link--primary" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card__topline"><span class="card__number">02</span><span class="card__category">Web application</span></div>
+        <article class="card card--case">
+          <div class="card__topline"><span class="card__status card__status--live">Live app</span><span class="card__category">Web application</span></div>
           <h3 class="card__title">Chama Ledger</h3>
-          <p class="card__text">
-            A browser-based record-keeping app for Kenyan chamas to track contributions, late fines, loans, welfare and expenses. Explore the demo to see searchable records and year-end share-out tools.
-          </p>
+          <p class="card__text">A browser-based record-keeping app for Kenyan chamas (savings groups).</p>
+          <dl class="xyz">
+            <div><dt>Problem</dt><dd>Chama records scattered across notebooks and chats are hard to verify, and year-end share-outs are error-prone.</dd></div>
+            <div><dt>Method</dt><dd>Built a searchable web app in HTML, CSS and JavaScript that logs contributions, fines, loans, welfare and expenses, with calculators and a share-out tool.</dd></div>
+            <div><dt>Result</dt><dd>Members get one place to check any balance, and any group can try a live demo from a link.</dd></div>
+          </dl>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>GitHub Pages</li></ul>
           <div class="card__actions">
             <a href="https://otienoryan786-lab.github.io/chama-ledger/" class="card__link card__link--primary" target="_blank" rel="noopener noreferrer">Explore live project <span aria-hidden="true">↗</span></a>
             <a href="https://github.com/otienoryan786-lab/chama-ledger" class="card__link" target="_blank" rel="noopener noreferrer">Source code <span aria-hidden="true">↗</span></a>
           </div>
         </article>
 
-        <article class="card">
-          <div class="card__topline"><span class="card__number">03</span><span class="card__category">HTML &amp; CSS</span></div>
+        <article class="card card--case">
+          <div class="card__topline"><span class="card__status">Team leader</span><span class="card__category">Group project</span></div>
+          <h3 class="card__title">Leaf &amp; Living</h3>
+          <p class="card__text">A React plant catalogue for visitors and an admin portal for staff, built by a team of four at Moringa School.</p>
+          <dl class="xyz">
+            <div><dt>Problem</dt><dd>Four developers had to build in parallel without clashing, and the pages risked looking inconsistent.</dd></div>
+            <div><dt>Method</dt><dd>Set up the repository, routes, shared layout and styles, a Git flow (main, develop, feature branches), pull requests and a Trello plan.</dd></div>
+            <div><dt>Result</dt><dd>Each member could build and merge their own pages independently, and the catalogue and admin portal share one look and navigation.</dd></div>
+          </dl>
+          <ul class="tags"><li>React</li><li>React Router</li><li>JSON Server</li><li>Git flow</li></ul>
+          <div class="card__actions">
+            <a href="https://github.com/otienoryan786-lab/leaf-and-living" class="card__link card__link--primary" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="card card--case">
+          <div class="card__topline"><span class="card__status card__status--live">Live site</span><span class="card__category">Graphic design</span></div>
+          <h3 class="card__title">Max_imum Designs</h3>
+          <p class="card__text">The graphic design brand I founded for logos, brand identities and everyday marketing graphics.</p>
+          <dl class="xyz">
+            <div><dt>Problem</dt><dd>Small brands often lack a consistent look, and clients want to know costs upfront.</dd></div>
+            <div><dt>Method</dt><dd>Designed logos, brand guidelines, stationery and social graphics, and defined service packages with a rate card.</dd></div>
+            <div><dt>Result</dt><dd>Complete, ready-to-use brand packages, and a website with transparent pricing.</dd></div>
+          </dl>
+          <ul class="tags"><li>Branding</li><li>Logo design</li><li>Photoshop</li><li>Illustrator</li><li>Canva</li></ul>
+          <div class="card__actions">
+            <a href="https://otienoryan786-lab.github.io/Max_imum-Designs/" class="card__link card__link--primary" target="_blank" rel="noopener noreferrer">Visit the website <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="card card--case">
+          <div class="card__topline"><span class="card__status">Startup concept</span><span class="card__category">Product &amp; brand</span></div>
+          <h3 class="card__title">DukaPay</h3>
+          <p class="card__text">Stock tracking and a path to micro-credit for small shops (dukas) in Kenya.</p>
+          <dl class="xyz">
+            <div><dt>Problem</dt><dd>Shop owners have to guess what to restock, and they struggle to show lenders how their business is doing.</dd></div>
+            <div><dt>Method</dt><dd>Designed a stock-tracking and micro-credit concept, with a pitch deck, a full brand identity and a Shop Health Check quiz on its own website.</dd></div>
+            <div><dt>Result</dt><dd>A complete startup concept, from the pitch to the brand to the first web page.</dd></div>
+          </dl>
+          <ul class="tags"><li>Product thinking</li><li>Branding</li><li>Web design</li></ul>
+        </article>
+
+      </div>
+
+      <h3 class="projects__subheading">More practice</h3>
+      <div class="practice">
+
+        <article class="card card--small">
+          <div class="card__topline"><span class="card__category">HTML &amp; CSS</span></div>
           <h3 class="card__title">Personal Portfolio</h3>
-          <p class="card__text">
-            A personal website introducing who I am, the skills I’m developing and the projects I’ve created so far.
-          </p>
+          <p class="card__text">This website: semantic HTML, a CSS Grid projects section and a layout that adapts to phones.</p>
           <div class="card__actions">
             <a href="https://github.com/otienoryan786-lab/Personal--Portfolio--2" class="card__link" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
           </div>
         </article>
 
-        <article class="card">
-          <div class="card__topline"><span class="card__number">04</span><span class="card__category">HTML lab</span></div>
+        <article class="card card--small">
+          <div class="card__topline"><span class="card__category">HTML lab</span></div>
           <h3 class="card__title">Adventures in Fire Island</h3>
-          <p class="card__text">
-            A travel blog page about Fire Island, featuring a hero section, highlights, an image gallery and a footer.
-          </p>
+          <p class="card__text">A travel blog page with a hero section, highlights, an image gallery and a footer.</p>
           <div class="card__actions">
             <a href="https://github.com/otienoryan786-lab/HTML-LAB" class="card__link" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
           </div>
         </article>
 
-        <article class="card">
-          <div class="card__topline"><span class="card__number">05</span><span class="card__category">CSS lab</span></div>
+        <article class="card card--small">
+          <div class="card__topline"><span class="card__category">CSS lab</span></div>
           <h3 class="card__title">CSS Layouts</h3>
-          <p class="card__text">
-            A CSS lab focused on practicing Flexbox and building confidence with page layout.
-          </p>
+          <p class="card__text">A lab on Flexbox, building confidence in arranging content for any screen size.</p>
           <div class="card__actions">
             <a href="https://github.com/otienoryan786-lab/phase-0-js-css-layouts-lab" class="card__link" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="card card--small">
+          <div class="card__topline"><span class="card__category">Python &amp; React</span></div>
+          <h3 class="card__title">Bootcamp coursework</h3>
+          <p class="card__text">Python programs with OOP, command-line apps and text analysis, plus React apps with hooks, all covered by automated tests.</p>
+          <div class="card__actions">
+            <a href="https://github.com/otienoryan786-lab?tab=repositories" class="card__link" target="_blank" rel="noopener noreferrer">Browse repositories <span aria-hidden="true">↗</span></a>
           </div>
         </article>
 
       </div>
     </section>
 
-    <section class="contact" id="contact">
+    <!-- ===================== EXPERIENCE & EDUCATION ===================== -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="section__heading">
+        <p class="section__eyebrow">Experience &amp; education</p>
+        <h2 class="section__title" id="experience-title">Where I’ve worked and studied.</h2>
+      </div>
+
+      <div class="journey">
+        <article class="job">
+          <div class="job__head">
+            <h3 class="job__title">Founder &amp; graphic designer, Max_imum Designs</h3>
+            <span class="job__date">2024 – Present</span>
+          </div>
+          <p class="job__org">Freelance and self-initiated design projects</p>
+          <ul class="job__list">
+            <li>Small brands lacked a consistent look, so I design <strong>logos, brand guidelines, stationery and social graphics</strong> in Photoshop, Illustrator and Canva, <span class="result">delivering complete, ready-to-use brand packages</span>.</li>
+            <li>Clients need to know costs upfront, so I defined <strong>service packages and a rate card</strong> and <span class="result">launched a brand website with transparent pricing</span>.</li>
+            <li>I manage multiple design tasks to deadlines while keeping quality consistent.</li>
+          </ul>
+        </article>
+
+        <div class="education">
+          <h3 class="education__heading">Education</h3>
+          <ul class="education__list">
+            <li>
+              <span class="education__name">Software Development, full-stack track</span>
+              <span class="education__org">Moringa School</span>
+              <span class="education__status">In progress</span>
+            </li>
+            <li>
+              <span class="education__name">Certificate in Graphic Design</span>
+              <span class="education__org">NAIROBITS</span>
+              <span class="education__status">Completed</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== HOW I WORK ===================== -->
+    <section class="section section--alt" id="process" aria-labelledby="process-title">
+      <div class="section__heading">
+        <p class="section__eyebrow">How I work</p>
+        <h2 class="section__title" id="process-title">From problem to polished product, in five steps.</h2>
+      </div>
+      <ol class="steps">
+        <li><h3>Define the problem</h3><p>Who is this for, and what is getting in their way?</p></li>
+        <li><h3>Design</h3><p>Sketch the structure, choose the palette and plan the layout before writing code.</p></li>
+        <li><h3>Develop</h3><p>Write clean, semantic code with clear names and small, descriptive commits.</p></li>
+        <li><h3>Test and refine</h3><p>Check every link, resize for phones, validate the HTML and run automated tests.</p></li>
+        <li><h3>Document and maintain</h3><p>Write a README so anyone can pick the project up and update it.</p></li>
+      </ol>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
       <div class="contact__inner">
         <div>
           <p class="section__eyebrow">Say hello</p>
-          <h2 class="contact__title">Let’s connect.</h2>
-          <p class="contact__text">Have a question or want to talk about a project? I’d be glad to hear from you.</p>
+          <h2 class="contact__title" id="contact-title">Let’s build something useful.</h2>
+          <p class="contact__text">I’m looking for an internship or junior role in front-end or full-stack development, or in brand and graphic design. Send me a message, or take my CV with you.</p>
+          <div class="contact__downloads">
+            <a class="button" href="assets/Ryan_Otieno_CV.pdf" download>Download CV (PDF) <span aria-hidden="true">↓</span></a>
+            <a class="contact__download-link" href="assets/Ryan_Otieno_Portfolio.pdf" download>Download portfolio (PDF) <span aria-hidden="true">↓</span></a>
+          </div>
         </div>
         <div class="contact__links">
           <a class="contact__email" href="mailto:otienoryan786@gmail.com">otienoryan786@gmail.com <span aria-hidden="true">↗</span></a>
           <a class="contact__phone" href="tel:+254112816303">+254 112 816 303</a>
+          <a class="contact__social" href="https://www.linkedin.com/in/ryan-o-710b82302/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a class="contact__social" href="https://github.com/otienoryan786-lab" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
@@ -164,7 +314,7 @@
 
   <footer class="footer">
     <a href="#home" class="footer__logo">Ryan Otieno<span>.</span></a>
-    <p>Software Development student at Moringa School</p>
+    <p>Software developer in training and graphic designer</p>
     <a class="footer__github" href="https://github.com/otienoryan786-lab" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
     <span class="footer__copy">© 2026 Ryan Otieno</span>
   </footer>
