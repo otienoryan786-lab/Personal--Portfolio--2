@@ -195,6 +195,9 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
 .card--small .card__title { font-size: 1.05rem; }
 .card__text { width: 100%; max-width: 60ch; margin-bottom: 20px; color: var(--text-muted); font-size: 0.91rem; line-height: 1.7; }
 .card--small .card__text { font-size: 0.86rem; }
+.card__media { display: grid; grid-template-columns: 0.82fr 1.18fr; gap: 10px; width: 100%; margin-bottom: 20px; }
+.card__media img { display: block; width: 100%; height: 100%; min-height: 132px; border: 1px solid var(--border); border-radius: 5px; object-fit: cover; }
+.card__media img:first-child { object-position: center; }
 .card__actions { display: flex; flex-wrap: wrap; gap: 12px 23px; width: 100%; margin-top: auto; }
 .card__link { color: #e8c29a; font-size: 0.82rem; font-weight: 600; transition: color 180ms ease; }
 .card__link span { margin-left: 4px; color: var(--accent); }
@@ -318,6 +321,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
   .projects { gap: 13px; }
   .card, .card--small { padding: 22px; }
   .card__topline { margin-bottom: 17px; }
+  .card__media { grid-template-columns: 1fr 1fr; }
   .xyz > div { grid-template-columns: 1fr; gap: 2px; }
   .education { padding: 22px; }
   .job { padding-left: 18px; }
