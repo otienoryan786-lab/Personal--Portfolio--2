@@ -1,6 +1,6 @@
 # Personal Portfolio
 
-A personal portfolio website built by **Ryan Otieno**, a Software Development student at Moringa School and a certified graphic designer (NAIROBITS), to show employers what I can build and design. Built with HTML and CSS only.
+A personal portfolio website built by **Ryan Otieno**, a Software Development student at Moringa School and a certified graphic designer (NAIROBITS), to show employers his React, JavaScript, Python and design work. Built with HTML and CSS only.
 
 ## 1. Definition of the Problem
 Recruiters and clients need to see quickly who I am, what I can do, what I have built and how to contact me. A CV alone does not show working projects, so the site pairs a short story with real, linked work, and lets visitors download my CV and a printable portfolio.
@@ -8,7 +8,7 @@ Recruiters and clients need to see quickly who I am, what I can do, what I have 
 ## 2. Determine the Design
 - **Header and hero:** navigation, a headline, a short introduction, a CV download link and my photo
 - **About:** a short bio and a toolkit split into Development and Design
-- **Projects:** four case cards laid out with CSS Grid, each written as **Problem, Method, Result**, followed by a smaller "More practice" grid
+- **Projects:** selected case cards laid out with CSS Grid, each written as **Problem, Method, Result**, followed by a smaller "More practice" grid
 - **Experience and education:** my design experience and my studies
 - **How I work:** the five-step process I follow on every project
 - **Contact:** email, phone, LinkedIn, GitHub and downloads of my CV and portfolio (PDF)

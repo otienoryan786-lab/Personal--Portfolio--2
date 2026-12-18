@@ -4,10 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#10231d">
-  <meta name="description" content="Ryan Otieno is a full-stack software development student at Moringa School and a certified graphic designer. See his projects, experience and CV, and get in touch.">
+  <meta name="description" content="Ryan Otieno is a software developer in training, React and JavaScript builder, and certified graphic designer. See his projects, experience and CV, and get in touch.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Ryan Otieno | Software Developer in Training &amp; Graphic Designer">
-  <meta property="og:description" content="Web apps and brand design for Kenyan small businesses and community groups. Projects, experience and CV.">
+  <meta property="og:description" content="React, JavaScript and Python projects for Kenyan small businesses and community groups. Projects, experience and CV.">
   <title>Ryan Otieno | Software Developer in Training &amp; Graphic Designer</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -50,8 +50,8 @@
     <div class="hero" id="home">
       <div class="hero__content">
         <p class="hero__eyebrow"><span class="hero__dot" aria-hidden="true"></span> Software developer in training <span class="hero__eyebrow-divider">/</span> Graphic designer</p>
-        <h1 class="hero__title">Learning to build <span>useful things</span> for people and communities.</h1>
-        <p class="hero__subtitle">I’m Ryan, a full-stack software development student at Moringa School and a certified graphic designer. I turn real problems of Kenyan small businesses and community groups into working, clearly designed web apps.</p>
+        <h1 class="hero__title">Building useful <span>digital experiences</span> for people and communities.</h1>
+        <p class="hero__subtitle">I’m Ryan, a front-end developer in training who builds React, JavaScript and Python projects for Kenyan small businesses and community groups, and tests and documents them. I study full-stack development at Moringa School and am a certified graphic designer.</p>
         <div class="hero__actions">
           <a href="#projects" class="button">See my projects <span aria-hidden="true">↓</span></a>
           <a href="assets/Ryan_Otieno_CV.pdf" class="hero__text-link" download>Download my CV <span aria-hidden="true">↓</span></a>
@@ -85,9 +85,9 @@
       </div>
       <div class="about">
         <div class="about__text">
-          <p>I’m studying Software Development at Moringa School, where I’m learning to turn ideas into websites and applications, and I trained in graphic design at NAIROBITS. Because I do both, the things I make work properly and look like someone cared about them.</p>
-          <p>My projects start with real problems I’ve seen in Kenyan small businesses and community groups: chama records kept in notebooks, shop owners guessing what to restock. I define the problem, design a solution, build it, test it and document it.</p>
-          <p>I’m looking for an internship or junior role in front-end or full-stack development, or in brand and graphic design.</p>
+          <p>I’m a front-end developer in training who designs the interface as well as builds it. At Moringa School I’m studying full-stack development, and at NAIROBITS I completed a certificate in graphic design.</p>
+          <p>My projects for Kenyan small businesses and community groups start with real problems. I define the problem, design a solution, build it, test it and document it.</p>
+          <p>I’m seeking an internship or junior front-end or full-stack role.</p>
         </div>
 
         <div class="about__skills">
@@ -100,7 +100,9 @@
             <li>CSS</li>
             <li>JavaScript</li>
             <li>React</li>
+            <li>React Router</li>
             <li>Python</li>
+            <li>Vite</li>
             <li>Git &amp; GitHub</li>
             <li>Jest &amp; Vitest</li>
           </ul>
@@ -134,13 +136,13 @@
       <div class="projects">
 
         <article class="card card--case">
-          <div class="card__topline"><span class="card__status card__status--live">Live app</span><span class="card__category">Web application</span></div>
+          <div class="card__topline"><span class="card__status card__status--live">Live app · 82 tests</span><span class="card__category">Web application</span></div>
           <h3 class="card__title">Chama Ledger</h3>
           <p class="card__text">A browser-based record-keeping app for Kenyan chamas (savings groups).</p>
           <dl class="xyz">
             <div><dt>Problem</dt><dd>Chama records scattered across notebooks and chats are hard to verify, and year-end share-outs are error-prone.</dd></div>
-            <div><dt>Method</dt><dd>Built a searchable web app in HTML, CSS and JavaScript that logs contributions, fines, loans, welfare and expenses, with calculators and a share-out tool.</dd></div>
-            <div><dt>Result</dt><dd>Members get one place to check any balance, and any group can try a live demo from a link.</dd></div>
+            <div><dt>Method</dt><dd>Built a vanilla JavaScript app with 5 record types, 6 calculators, duplicate M-Pesa code rejection and a tamper-evident audit trail.</dd></div>
+            <div><dt>Result</dt><dd>The app gives members one place to verify records and is backed by 82 automated tests and a live demo.</dd></div>
           </dl>
           <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>GitHub Pages</li></ul>
           <div class="card__actions">
@@ -150,54 +152,71 @@
         </article>
 
         <article class="card card--case">
-          <div class="card__topline"><span class="card__status">Team leader</span><span class="card__category">Group project</span></div>
+          <div class="card__topline"><span class="card__status">Team of 4 · Team lead</span><span class="card__category">React application</span></div>
           <h3 class="card__title">Leaf &amp; Living</h3>
-          <p class="card__text">A React plant catalogue for visitors and an admin portal for staff, built by a team of four at Moringa School.</p>
+          <p class="card__text">A React plant catalogue and admin portal built in parallel by four developers.</p>
           <dl class="xyz">
-            <div><dt>Problem</dt><dd>Four developers had to build in parallel without clashing, and the pages risked looking inconsistent.</dd></div>
-            <div><dt>Method</dt><dd>Set up the repository, routes, shared layout and styles, a Git flow (main, develop, feature branches), pull requests and a Trello plan.</dd></div>
-            <div><dt>Result</dt><dd>Each member could build and merge their own pages independently, and the catalogue and admin portal share one look and navigation.</dd></div>
+            <div><dt>Problem</dt><dd>The team needed to build in parallel without repository clashes or inconsistent pages.</dd></div>
+            <div><dt>Method</dt><dd>I set up React, Git flow and a shared layout, and led the team through pull requests and feature branches.</dd></div>
+            <div><dt>Result</dt><dd>7 routes, 11 components and full product add, edit and delete flows, supported by 26 Vitest tests.</dd></div>
           </dl>
-          <ul class="tags"><li>React</li><li>React Router</li><li>JSON Server</li><li>Git flow</li></ul>
+          <ul class="tags"><li>React</li><li>React Router</li><li>JSON Server</li><li>Vitest</li></ul>
           <div class="card__actions">
             <a href="https://github.com/otienoryan786-lab/leaf-and-living" class="card__link card__link--primary" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
           </div>
         </article>
 
         <article class="card card--case">
-          <div class="card__topline"><span class="card__status card__status--live">Live site</span><span class="card__category">Graphic design</span></div>
-          <h3 class="card__title">Max_imum Designs</h3>
-          <p class="card__text">The graphic design brand I founded for logos, brand identities and everyday marketing graphics.</p>
+          <div class="card__topline"><span class="card__status">Installable offline app</span><span class="card__category">Web application</span></div>
+          <h3 class="card__title">Hesabu</h3>
+          <p class="card__text">An offline daily-remittance record for boda and matatu owners and drivers.</p>
           <dl class="xyz">
-            <div><dt>Problem</dt><dd>Small brands often lack a consistent look, and clients want to know costs upfront.</dd></div>
-            <div><dt>Method</dt><dd>Designed logos, brand guidelines, stationery and social graphics, and defined service packages with a rate card.</dd></div>
-            <div><dt>Result</dt><dd>Complete, ready-to-use brand packages, and a website with transparent pricing.</dd></div>
+            <div><dt>Problem</dt><dd>Owners and drivers disputed daily payments and reused M-Pesa codes.</dd></div>
+            <div><dt>Method</dt><dd>Built an installable offline app where each payment is recorded and the owner and driver agree or dispute it.</dd></div>
+            <div><dt>Result</dt><dd>Both sides get one locked daily record and reused M-Pesa codes are rejected.</dd></div>
           </dl>
-          <ul class="tags"><li>Branding</li><li>Logo design</li><li>Photoshop</li><li>Illustrator</li><li>Canva</li></ul>
-          <div class="card__actions">
-            <a href="https://otienoryan786-lab.github.io/Max_imum-Designs/" class="card__link card__link--primary" target="_blank" rel="noopener noreferrer">Visit the website <span aria-hidden="true">↗</span></a>
-          </div>
+          <ul class="tags"><li>JavaScript</li><li>Service worker</li><li>Web app manifest</li></ul>
+          <div class="card__actions"><a href="https://github.com/otienoryan786-lab/hesabu" class="card__link card__link--primary" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a></div>
         </article>
 
         <article class="card card--case">
-          <div class="card__topline"><span class="card__status">Startup concept</span><span class="card__category">Product &amp; brand</span></div>
-          <h3 class="card__title">DukaPay</h3>
-          <p class="card__text">Stock tracking and a path to micro-credit for small shops (dukas) in Kenya.</p>
-          <div class="card__media">
-            <img src="assets/DukaPay%20brand/DukaPay_Brand_Package%20(1)/DukaPay_Brand_Package/02_App_Icon_and_Favicon/DukaPay_AppIcon_1024_square.png" width="1024" height="1024" alt="DukaPay app icon">
-            <img src="assets/DukaPay%20brand/DukaPay_Brand_Package%20(1)/DukaPay_Brand_Package/03_Social_Media/DukaPay_Instagram_Post_1_Stockout.png" width="1080" height="1080" alt="DukaPay stockout social media post">
-          </div>
+          <div class="card__topline"><span class="card__status">33 tests</span><span class="card__category">Python CLI</span></div>
+          <h3 class="card__title">Project Tracker CLI</h3>
+          <p class="card__text">A Python command-line tool for managing team work from the terminal.</p>
           <dl class="xyz">
-            <div><dt>Problem</dt><dd>Shop owners have to guess what to restock, and they struggle to show lenders how their business is doing.</dd></div>
-            <div><dt>Method</dt><dd>Designed a stock-tracking and micro-credit concept, with a pitch deck, a full brand identity and a Shop Health Check quiz on its own website.</dd></div>
-            <div><dt>Result</dt><dd>A complete startup concept, from the pitch to the brand to the first web page.</dd></div>
+            <div><dt>Problem</dt><dd>Team work needed a persistent, terminal-based way to track models and relationships.</dd></div>
+            <div><dt>Method</dt><dd>Built object-oriented models with inheritance and many-to-many relationships, JSON storage and rich terminal output.</dd></div>
+            <div><dt>Result</dt><dd>33 pytest tests cover the application at approximately 90% coverage.</dd></div>
           </dl>
-          <ul class="tags"><li>Product thinking</li><li>Branding</li><li>Web design</li></ul>
+          <ul class="tags"><li>Python</li><li>pytest</li><li>rich</li><li>JSON</li></ul>
+          <div class="card__actions"><a href="https://github.com/otienoryan786-lab/project-tracker-cli" class="card__link card__link--primary" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a></div>
+        </article>
+
+        <article class="card card--case">
+          <div class="card__topline"><span class="card__status">Single-page app</span><span class="card__category">JavaScript · REST API</span></div>
+          <h3 class="card__title">Wordly</h3>
+          <p class="card__text">A dictionary single-page app for quick word lookups and favourites.</p>
+          <dl class="xyz">
+            <div><dt>Problem</dt><dd>Learners needed quick dictionary lookups with useful saved-history features.</dd></div>
+            <div><dt>Method</dt><dd>Used the Free Dictionary API to add favourites, recent searches, word of the day and light and dark themes.</dd></div>
+            <div><dt>Result</dt><dd>A responsive app with handling for not-found, timeout and offline states.</dd></div>
+          </dl>
+          <ul class="tags"><li>JavaScript</li><li>REST API</li><li>Bootstrap</li></ul>
+          <div class="card__actions"><a href="https://github.com/otienoryan786-lab/Single-Page-Application-WORDLY" class="card__link card__link--primary" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a></div>
+        </article>
+
+        <article class="card card--case">
+          <div class="card__topline"><span class="card__status card__status--live">Live site</span><span class="card__category">Graphic design</span></div>
+          <h3 class="card__title">Max_imum Designs</h3>
+          <p class="card__text">My freelance and own-brand graphic design studio.</p>
+          <dl class="xyz">
+            <div><dt>Problem</dt><dd>Small brands lacked consistent visual identities and ready-to-use marketing assets.</dd></div>
+            <div><dt>Method</dt><dd>I designed logo systems, brand guidelines, stationery and social templates for clients and my own studio.</dd></div>
+            <div><dt>Result</dt><dd>Complete, editable brand packages, including 60 studio logo files, a 13-page guide and 16 print-ready stationery items.</dd></div>
+          </dl>
+          <ul class="tags"><li>Branding</li><li>Logo design</li><li>Photoshop</li><li>Illustrator</li></ul>
           <div class="card__actions">
-            <a href="assets/DukaPay%20brand/DukaPay_Brand_Guidelines_v1.0%20(1).pdf" class="card__link card__link--primary" target="_blank" rel="noopener noreferrer">View brand guidelines <span aria-hidden="true">↗</span></a>
-            <a href="assets/DukaPay%20brand/DukaPay_Startup_Version.pptx" class="card__link" download>Download pitch deck <span aria-hidden="true">↓</span></a>
-            <a href="assets/DukaPay%20brand/DukaPay_Brand_Package%20(1).zip" class="card__link" download>Download brand package <span aria-hidden="true">↓</span></a>
-            <a href="assets/DukaPay%20brand/DukaPay_Stationery_Print_Files.zip" class="card__link" download>Download stationery files <span aria-hidden="true">↓</span></a>
+            <a href="https://otienoryan786-lab.github.io/Max_imum-Designs/" class="card__link card__link--primary" target="_blank" rel="noopener noreferrer">Visit the website <span aria-hidden="true">↗</span></a>
           </div>
         </article>
 
@@ -260,9 +279,9 @@
           </div>
           <p class="job__org">Freelance and self-initiated design projects</p>
           <ul class="job__list">
-            <li>Small brands lacked a consistent look, so I design <strong>logos, brand guidelines, stationery and social graphics</strong> in Photoshop, Illustrator and Canva, <span class="result">delivering complete, ready-to-use brand packages</span>.</li>
-            <li>Clients need to know costs upfront, so I defined <strong>service packages and a rate card</strong> and <span class="result">launched a brand website with transparent pricing</span>.</li>
-            <li>I manage multiple design tasks to deadlines while keeping quality consistent.</li>
+            <li>Built DM Solutions’ brand identity in December 2026: a <strong>logo system, stationery, social templates and 9-page guidelines</strong> delivered as editable source files.</li>
+            <li>Built my own studio brand, including <strong>60 logo files, a 13-page guide and 16 print-ready stationery items</strong>.</li>
+            <li>Manage freelance design work against deadlines while keeping quality consistent.</li>
           </ul>
         </article>
 
@@ -305,7 +324,7 @@
         <div>
           <p class="section__eyebrow">Say hello</p>
           <h2 class="contact__title" id="contact-title">Let’s build something useful.</h2>
-          <p class="contact__text">I’m looking for an internship or junior role in front-end or full-stack development, or in brand and graphic design. Send me a message, or take my CV with you.</p>
+          <p class="contact__text">I’m seeking an internship or junior front-end or full-stack role. Send me a message, or take my CV with you.</p>
           <div class="contact__downloads">
             <a class="button" href="assets/Ryan_Otieno_CV.pdf" download>Download CV (PDF) <span aria-hidden="true">↓</span></a>
             <a class="contact__download-link" href="assets/Ryan_Otieno_Portfolio.pdf" download>Download portfolio (PDF) <span aria-hidden="true">↓</span></a>
@@ -324,7 +343,7 @@
 
   <footer class="footer">
     <a href="#home" class="footer__logo">Ryan Otieno<span>.</span></a>
-    <p>Software developer in training and graphic designer</p>
+    <p>Software developer in training · React · JavaScript · Python · Graphic designer</p>
     <a class="footer__github" href="https://github.com/otienoryan786-lab" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
     <span class="footer__copy">© 2026 Ryan Otieno</span>
   </footer>
